@@ -336,10 +336,10 @@ body{
         display: inline-block;
         justify-content: center;
         align-items: center;
-        margin-left: 190px;
+        margin-left: 50px;
     }
     .media_ft{
-        margin-left: 260px;
+        margin-left: 20px;
     }
     .yoz{
         font-size: 15px;
@@ -350,24 +350,45 @@ body{
         align-items: center;
         margin-left: 25px;
     }
-        .orovchi13{
-        display: inline-block;
-        justify-content: center;
-        align-items: center;
-        margin-left: 23px;
-    }
+   
     .yozz{
-        margin-left: 190px;
+        margin-left: -0px;
         margin-bottom: 30px;
     }
     .left_sec{
-        margin-left: 60px;
+        
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+        margin-left: 28px;
+        
+    }
+    .bottomm{
+        select{
+            width: 300px;
+        }
+       
+    }
+    .list_sc{
+        select{
+            width: 300px;
+        }
+
+    }
+    .topp{
+        width: 300px;
+        select{
+            width: 300px;
+        }
     }
         .right_sec{
-            margin-left: 120px;
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+        margin-left: -28px;
         }
     .media{
-        margin-left: 190px;
+        margin-left: 10px;
     }
     .mediaa{
         margin-right: 35px;
@@ -376,10 +397,25 @@ body{
            display: inline-block;
         justify-content: center;
         align-items: center;
-        margin-left: 190px;
     }
-    .sec_text{
-        margin-left: 240px;
+    .orovchi3{
+          display: inline-block;
+        justify-content: center;
+        align-items: center;
     }
-    
+    .right_ftr{
+       
+        iframe{
+            margin-left: 30px;
+            margin-top: 30px;
+             width: 340px;
+             height: 340px;
+        }
+    }
+    .left_ftr{
+        margin-left: 30px;
+        margin-top: 30px;
+        width: 340px;
+        height: 540px;
+    }
 }
