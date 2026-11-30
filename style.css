@@ -262,7 +262,7 @@ body{
 .ftr_ctr{
     justify-content: center;
     display: flex;
-    gap: 900px;
+    justify-content: space-around;
     color: rgb(83, 81, 81);
 }
 .topp{
@@ -311,22 +311,7 @@ body{
 
         }
     }
-    header .div_header img{
-        max-width: 85px;
-        max-height: 190px;
-    }
-    .div_header{
-        max-width: 120px;
-        max-height: 490px;
-    }
-    .ong{
-        font-size: 12px;
-    }
-    .hi,.goodbye{
-        max-width: 190px;
-        padding: 0;
-        display: block;
-    }
+   
     .mmidd img{
         width: 320px;
         height: 320px;
@@ -436,4 +421,42 @@ body{
         height: 540px;
     }
     
+
+        .ftr_ctr{
+            gap: 80px;
+        }
+        .orovchi{
+            margin-left: 12px;
+            .blokk{
+               width: 350px;
+               border-radius: 5px;
+               margin-left: 20px;
+               font-size: 20px;
+               padding-bottom: 170px;
+            }
+
+        display: inline-block;
+        justify-content: center;
+        align-items: center;
+        }
+         header .div_header img{
+        max-width: 120px;
+        max-height: 190px;
+    }
+    .hi{
+        width: 175px;
+    }
+    .textt{
+        margin-right: 20px;
+    }
+    .goodbye{
+        width: 175px;
+    }
+    .div_header{
+        width: 350px;
+        height: 350px;
+    }
+   .ong{
+    margin-left: 20px;
+   }
 }
