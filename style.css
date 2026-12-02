@@ -459,4 +459,29 @@ body{
    .ong{
     margin-left: 20px;
    }
+   nav{
+    display: inline;
+    flex-direction: column;
+    .btn{
+        margin-left: 17px;
+    border-color: #D5621D;
+    color: white;
+    background: #210E09;
+    width: 350px;
+    height: 51px;
+    border-radius: 5px;
+     font-weight: 400;
+    font-size: 14px;
+
+}
+   }
+   .nav_list{
+    display: inline;
+    font-size: 30px;
+    font-weight: 600;
+
+   }
+   .nav_content{
+    gap: 30px;
+   }
 }
